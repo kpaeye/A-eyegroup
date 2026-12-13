@@ -1,0 +1,1072 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A-eye Group | Engineering, Technology & Innovation</title>
+
+<meta name="description" content="A-eye Group is a Botswana-based engineering and technology company focused on digital innovation, engineering solutions and industrial transformation.">
+
+<style>
+:root {
+    --navy: #101d32;
+    --navy-light: #192d49;
+    --red: #ed3434;
+    --white: #ffffff;
+    --grey: #f4f6f9;
+    --text: #273449;
+    --muted: #718096;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text);
+    line-height: 1.6;
+    background: white;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* NAVIGATION */
+
+header {
+    background: var(--navy);
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--red);
+}
+
+.logo small {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 5px;
+    color: #cbd5e1;
+    font-weight: 500;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #e2e8f0;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--red);
+}
+
+.nav-contact {
+    background: var(--red);
+    padding: 11px 19px;
+    border-radius: 4px;
+    color: white !important;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    color: white;
+    background:
+    linear-gradient(90deg, rgba(8,20,39,.96),
+    rgba(8,20,39,.75)),
+    url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=2000&q=85")
+    center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 760px;
+    padding: 100px 0;
+}
+
+.hero-tag {
+    color: #ff6565;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 66px);
+    line-height: 1.13;
+    margin: 22px 0;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    color: var(--red);
+}
+
+.hero p {
+    max-width: 620px;
+    color: #d5deea;
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 25px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.btn-primary {
+    background: var(--red);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #c92323;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border: 1px solid #ffffff80;
+    color: white;
+    margin-left: 12px;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--navy);
+}
+
+/* INTRODUCTION */
+
+.intro {
+    padding: 100px 0;
+}
+
+.section-label {
+    color: var(--red);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.section-heading {
+    color: var(--navy);
+    font-size: clamp(29px, 4vw, 42px);
+    line-height: 1.2;
+    margin: 15px 0 22px;
+}
+
+.intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.intro-text p {
+    color: var(--muted);
+    margin-bottom: 18px;
+}
+
+.intro-image {
+    min-height: 370px;
+    background:
+    linear-gradient(#101d3230,#101d3240),
+    url("https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1000&q=85")
+    center/cover;
+    border-radius: 5px;
+}
+
+/* SERVICES */
+
+.services {
+    padding: 100px 0;
+    background: var(--grey);
+}
+
+.section-top {
+    max-width: 650px;
+    margin-bottom: 50px;
+}
+
+.section-top p {
+    color: var(--muted);
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.service-card {
+    background: white;
+    padding: 35px 28px;
+    border-radius: 5px;
+    border-bottom: 3px solid transparent;
+    transition: .3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    border-bottom-color: var(--red);
+    box-shadow: 0 15px 35px #101d3210;
+}
+
+.service-icon {
+    font-size: 30px;
+    margin-bottom: 22px;
+}
+
+.service-card h3 {
+    color: var(--navy);
+    margin-bottom: 13px;
+    font-size: 19px;
+}
+
+.service-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* INDUSTRIES */
+
+.industries {
+    padding: 100px 0;
+}
+
+.industry-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 45px;
+}
+
+.industry {
+    min-height: 220px;
+    background: var(--navy);
+    color: white;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    border-radius: 4px;
+    transition: .3s;
+}
+
+.industry:hover {
+    background: var(--red);
+    transform: translateY(-5px);
+}
+
+.industry h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.industry p {
+    font-size: 12px;
+    color: #dce4ef;
+}
+
+/* INNOVATION */
+
+.innovation {
+    background: var(--navy);
+    color: white;
+    padding: 100px 0;
+}
+
+.innovation-grid {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.innovation h2 {
+    font-size: 40px;
+    line-height: 1.2;
+    margin: 17px 0;
+}
+
+.innovation p {
+    color: #bdc9d9;
+    margin-bottom: 25px;
+}
+
+.innovation-visual {
+    border: 1px solid #ffffff25;
+    padding: 40px;
+    background: #ffffff08;
+    border-radius: 6px;
+}
+
+.innovation-visual h3 {
+    color: var(--red);
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.innovation-visual p {
+    font-size: 14px;
+}
+
+/* VISION */
+
+.vision {
+    padding: 100px 0;
+    text-align: center;
+    background: var(--grey);
+}
+
+.vision-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.vision h2 {
+    color: var(--navy);
+    font-size: clamp(30px, 4vw, 43px);
+    margin: 18px 0;
+}
+
+.vision p {
+    color: var(--muted);
+    font-size: 16px;
+}
+
+/* PARTNERSHIPS */
+
+.partnerships {
+    padding: 85px 0;
+    text-align: center;
+}
+
+.partnerships p {
+    color: var(--muted);
+    max-width: 650px;
+    margin: 15px auto 28px;
+}
+
+/* CONTACT */
+
+.contact {
+    padding: 90px 0;
+    background: var(--navy);
+    color: white;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.contact p {
+    color: #cbd5e1;
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #091425;
+    color: #aab6c6;
+    padding: 35px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.footer-logo {
+    color: white;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.footer-logo span {
+    color: var(--red);
+}
+
+footer p {
+    font-size: 12px;
+}
+
+/* MOBILE */
+
+@media(max-width: 850px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 82px;
+        left: 0;
+        width: 100%;
+        background: var(--navy);
+        padding: 25px 5%;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .intro-grid,
+    .innovation-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .industry-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 550px) {
+
+    .hero {
+        min-height: 570px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .service-grid,
+    .industry-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .btn {
+        margin: 5px 0;
+    }
+
+    .intro,
+    .services,
+    .industries,
+    .innovation,
+    .vision {
+        padding: 70px 0;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+
+/* FOUNDER & MANAGING DIRECTOR */
+.founder-profile {
+    padding: 95px 0;
+    background: var(--grey);
+}
+.founder-grid {
+    display: grid;
+    grid-template-columns: minmax(280px, .82fr) 1.18fr;
+    gap: 64px;
+    align-items: center;
+}
+.founder-photo-wrap {
+    position: relative;
+    max-width: 440px;
+    margin: 0 auto;
+}
+.founder-photo {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center 25%;
+    border-radius: 6px;
+    box-shadow: 18px 18px 0 var(--navy);
+}
+.founder-copy h2 {
+    color: var(--navy);
+    font-size: clamp(30px, 4vw, 43px);
+    line-height: 1.15;
+    margin: 13px 0 8px;
+}
+.founder-role {
+    color: var(--red);
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+.founder-copy p {
+    color: var(--muted);
+    margin-bottom: 17px;
+}
+.founder-credentials {
+    margin-top: 25px;
+    padding: 22px 24px;
+    background: white;
+    border-left: 3px solid var(--red);
+    border-radius: 3px;
+}
+.founder-credentials h3 {
+    color: var(--navy);
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+.founder-credentials p {
+    margin: 0;
+    font-size: 14px;
+}
+.founder-signoff {
+    margin-top: 25px;
+    color: var(--navy);
+    font-weight: 700;
+    font-size: 14px;
+}
+@media(max-width: 850px) {
+    .founder-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+    .founder-photo-wrap {
+        width: min(100%, 390px);
+    }
+    .founder-copy {
+        max-width: 680px;
+        margin: 0 auto;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container navbar">
+
+        <a href="#home" class="logo">
+            a-eye<span>.</span>
+            <small>GROUP</small>
+        </a>
+
+        <button class="menu-toggle"
+        onclick="toggleMenu()">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" onclick="closeMenu()">Home</a></li>
+            <li><a href="#about" onclick="closeMenu()">About Us</a></li>
+            <li><a href="#founder" onclick="closeMenu()">Leadership</a></li>
+            <li><a href="#services" onclick="closeMenu()">Services</a></li>
+            <li><a href="#industries" onclick="closeMenu()">Industries</a></li>
+            <li><a href="#innovation" onclick="closeMenu()">Innovation</a></li>
+            <li><a href="#contact" class="nav-contact"
+            onclick="closeMenu()">Contact Us</a></li>
+        </ul>
+
+    </div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+    <div class="container">
+
+        <div class="hero-content">
+
+            <span class="hero-tag">
+                Engineering | Technology | Innovation
+            </span>
+
+            <h1>
+                Building Solutions.<br>
+                Enabling <span>Progress.</span>
+            </h1>
+
+            <p>
+                A-eye Group is an emerging engineering and technology
+                company committed to developing innovative solutions,
+                advancing digital transformation and creating value
+                across industrial and commercial sectors.
+            </p>
+
+            <a href="#about" class="btn btn-primary">
+                Discover A-eye Group
+            </a>
+
+            <a href="#services" class="btn btn-outline">
+                Explore Our Services
+            </a>
+
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="intro" id="about">
+    <div class="container intro-grid">
+
+        <div class="intro-text">
+
+            <span class="section-label">Who We Are</span>
+
+            <h2 class="section-heading">
+                A forward-thinking engineering and technology company.
+            </h2>
+
+            <p>
+                A-eye Group (Pty) Ltd is a Botswana-based company
+                focused on engineering, technology development
+                and innovative solutions.
+            </p>
+
+            <p>
+                We believe technology should do more than simplify
+                processes. It should improve performance, strengthen
+                decision-making and unlock new opportunities.
+            </p>
+
+            <p>
+                Our approach combines technical thinking,
+                practical problem-solving and innovation to
+                address real-world challenges.
+            </p>
+
+        </div>
+
+        <div class="intro-image"></div>
+
+    </div>
+</section>
+
+
+<!-- FOUNDER & MANAGING DIRECTOR -->
+<section class="founder-profile" id="founder">
+    <div class="container founder-grid">
+        <div class="founder-photo-wrap">
+            <img
+                class="founder-photo"
+                src="executive-portrait.png"
+                alt="Kopano Tsebe, Founder and Managing Director of A-eye Group"
+                loading="lazy"
+            >
+        </div>
+
+        <div class="founder-copy">
+            <span class="section-label">Leadership</span>
+            <h2>Kopano Tsebe</h2>
+            <div class="founder-role">Founder &amp; Managing Director</div>
+
+            <p>
+                Kopano Tsebe is the Founder and Managing Director of A-eye Group
+                (Pty) Ltd, a Botswana-based engineering and technology company
+                established around practical problem-solving, innovation and
+                the responsible use of technology.
+            </p>
+
+            <p>
+                With a background in Electrical and Electronic Engineering and
+                additional training in automation, instrumentation and process
+                control, he brings together engineering knowledge, operational
+                experience and an interest in developing technology-led solutions
+                for real-world challenges.
+            </p>
+
+            <p>
+                His vision for A-eye Group is to build a diversified engineering
+                and technology organisation. The company’s approach begins with
+                practical digital solutions—including documentation digitisation,
+                digital forms, workflow management and reporting—and aims to
+                expand into broader industrial technology, automation and
+                operational transformation.
+            </p>
+
+            <div class="founder-credentials">
+                <h3>Education &amp; Professional Development</h3>
+                <p>
+                    Diploma in Electrical &amp; Electronic Engineering ·
+                    Certificate of Competency in Automation, Instrumentation
+                    &amp; Process Control · Six Sigma White Belt
+                </p>
+            </div>
+
+            <div class="founder-signoff">
+                Building solutions. Enabling progress.
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+    <div class="container">
+
+        <div class="section-top">
+
+            <span class="section-label">What We Do</span>
+
+            <h2 class="section-heading">
+                Our Areas of Focus
+            </h2>
+
+            <p>
+                Developing practical solutions through the
+                integration of engineering, technology and
+                innovative thinking.
+            </p>
+
+        </div>
+
+        <div class="service-grid">
+
+            <div class="service-card">
+                <div class="service-icon">⚙️</div>
+                <h3>Engineering Solutions</h3>
+                <p>
+                    Technical solutions, engineering support
+                    and technology-driven approaches to
+                    industrial challenges.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">💻</div>
+                <h3>Digital Solutions</h3>
+                <p>
+                    Development of digital platforms,
+                    management systems and applications
+                    that improve organisational efficiency.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">📊</div>
+                <h3>Digital Transformation</h3>
+                <p>
+                    Helping organisations explore smarter
+                    workflows, data-driven operations and
+                    technology adoption.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🔬</div>
+                <h3>Technology Innovation</h3>
+                <p>
+                    Research, experimentation and development
+                    of technology-based solutions to
+                    emerging industry needs.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🏗️</div>
+                <h3>Industrial Technology</h3>
+                <p>
+                    Exploring technology applications
+                    across industrial infrastructure,
+                    equipment and operations.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🤝</div>
+                <h3>Technical Partnerships</h3>
+                <p>
+                    Building collaborative relationships
+                    with organisations, professionals
+                    and technology providers.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- INDUSTRIES -->
+
+<section class="industries" id="industries">
+    <div class="container">
+
+        <span class="section-label">Industries</span>
+
+        <h2 class="section-heading">
+            Where We Create Value
+        </h2>
+
+        <div class="industry-grid">
+
+            <div class="industry">
+                <h3>Mining</h3>
+                <p>
+                    Digital innovation and engineering
+                    solutions for mining operations.
+                </p>
+            </div>
+
+            <div class="industry">
+                <h3>Industrial</h3>
+                <p>
+                    Technology and engineering applications
+                    for industrial environments.
+                </p>
+            </div>
+
+            <div class="industry">
+                <h3>Infrastructure</h3>
+                <p>
+                    Innovative approaches to infrastructure
+                    and technical development.
+                </p>
+            </div>
+
+            <div class="industry">
+                <h3>Commercial</h3>
+                <p>
+                    Digital systems and solutions
+                    for business operations.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- INNOVATION -->
+
+<section class="innovation" id="innovation">
+    <div class="container innovation-grid">
+
+        <div>
+
+            <span class="section-label">
+                Innovation & Development
+            </span>
+
+            <h2>
+                Turning ideas into practical technology solutions.
+            </h2>
+
+            <p>
+                We are committed to exploring how emerging
+                technologies can solve operational problems,
+                improve productivity and create new possibilities.
+            </p>
+
+            <p>
+                Through research, software development and
+                engineering-led innovation, A-eye Group seeks
+                to contribute to the future of industry.
+            </p>
+
+            <a href="#contact" class="btn btn-primary">
+                Explore Collaboration
+            </a>
+
+        </div>
+
+        <div class="innovation-visual">
+
+            <h3>A-eye Innovation</h3>
+
+            <p>
+                From concept development to practical
+                digital applications, we believe in
+                building technology that addresses
+                real-world challenges.
+            </p>
+
+            <p>
+                Engineering thinking. Digital capabilities.
+                Practical impact.
+            </p>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- VISION -->
+
+<section class="vision">
+    <div class="container vision-content">
+
+        <span class="section-label">Our Vision</span>
+
+        <h2>
+            To become a diversified engineering and
+            technology group delivering solutions
+            beyond boundaries.
+        </h2>
+
+        <p>
+            We aspire to build an organisation that
+            combines engineering excellence, technological
+            advancement and strategic partnerships to
+            contribute to sustainable industrial and
+            economic development.
+        </p>
+
+    </div>
+</section>
+
+<!-- PARTNERSHIPS -->
+
+<section class="partnerships">
+    <div class="container">
+
+        <span class="section-label">Let's Build Together</span>
+
+        <h2 class="section-heading">
+            Innovation grows through collaboration.
+        </h2>
+
+        <p>
+            We welcome opportunities to engage with
+            businesses, industry professionals,
+            technology providers and organisations
+            interested in engineering and digital innovation.
+        </p>
+
+        <a href="#contact" class="btn btn-primary">
+            Partner With Us
+        </a>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+    <div class="container">
+
+        <span class="section-label">
+            Get In Touch
+        </span>
+
+        <h2>
+            Have an idea or opportunity?
+        </h2>
+
+        <p>
+            Let's explore how engineering, technology
+            and innovation can create value for your
+            organisation.
+        </p>
+
+        <a href="mailto:YOUR_EMAIL_HERE"
+        class="btn btn-primary">
+            Contact A-eye Group
+        </a>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <div class="container footer-content">
+
+        <div>
+            <div class="footer-logo">
+                A-eye<span>.</span> Group
+            </div>
+
+            <p>Engineering | Technology | Innovation</p>
+        </div>
+
+        <p>
+            © <span id="year"></span> A-eye Group (Pty) Ltd.
+            All Rights Reserved.
+        </p>
+
+    </div>
+</footer>
+
+<script>
+
+function toggleMenu() {
+    document.getElementById("navLinks")
+    .classList.toggle("active");
+}
+
+function closeMenu() {
+    document.getElementById("navLinks")
+    .classList.remove("active");
+}
+
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
